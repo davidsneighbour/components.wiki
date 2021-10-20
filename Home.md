@@ -1,3 +1,3 @@
 - [[DNB Hugo Netlification/Content Security Policy|Content Security Policy]]
 - [[Open Search|DNB Hugo Components---OpenSearch]]
-- [[Schema.org|Schema.org configuration]]
+- [[Schema.org Configuration|Schema.org configuration]]
