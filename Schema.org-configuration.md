@@ -1,6 +1,6 @@
 | :bell: | This is a quick write-up of the ways the SEO component is determining what information to add to the schema-org-markup. Its work in progress. Feel free to add your thoughts in [Discussions](https://github.com/dnb-org/components/discussions) and open [Issues](https://github.com/dnb-org/components/issues) or PRs. |
 | --- | :--- | 
-| :warning: | **ALL** samples in this document assume you have a file `config/_default/params.toml`. If you add the setup to your `config.toml` in the root directory then add `[params]` to the subsections.  |
+| :warning: | **ALL** samples in this document assume you have a file `config/_default/params.toml`. If you add the setup to your `config.toml` in the root directory then add `[params]` to the subsections. Also, I will only document TOML setup options. You either know how to transform that to YAML or JSON configurations or use a converter that does the trick.  |
 
 ## Manual Setup
 
