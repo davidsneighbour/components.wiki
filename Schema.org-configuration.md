@@ -8,9 +8,15 @@ All schemas can **explicitly** be set up by adding their values in dictionaries/
 
 ```toml
 [schema-org]
-[schema-org.website]
-title = "title of the website"
+[schema-org.thing]
+title = "value"
 ```
+
+The currently implemented `Things` are:
+
+- Thing > CreativeWork > [_WebSite_](https://schema.org/WebSite)
+
+Things can be CamelCased or lowercased. The component will catch it.
 
 The above will override the places that the default setup will look at for this information. Elements that can have only one object need to be added via `[schema-org/objectname]` and elements that allow multiple items need `[[schema-org/objectname]]`.
 
