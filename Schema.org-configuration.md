@@ -1,6 +1,18 @@
 | :bell: | This is a quick write-up of the ways the SEO component is determining what information to add to the schema-org-markup. Its work in progress. Feel free to add your thoughts in [Discussions](https://github.com/dnb-org/components/discussions) and open [Issues](https://github.com/dnb-org/components/issues) or PRs. |
 | --- | :--- | 
+| :warning: | **ALL** samples in this document assume you have a file `config/_default/params.toml`. If you add the setup to your `config.toml` in the root directory then add `[params]` to the subsections.  |
 
+## Manual Setup
+
+All schemas can **explicitly** be set up by adding their values in dictionaries/arrays in the params configuration section. 
+
+```toml
+[schema-org]
+[schema-org.website]
+title = "title of the website"
+```
+
+The above will override the places that the default setup will look at for this information. Elements that can have only one object need to be added via `[schema-org/objectname]` and elements that allow multiple items need `[[schema-org/objectname]]`.
 
 ## Global Setup
 
@@ -9,4 +21,6 @@ Global setup will result in identical schema markup over all documents of the we
 - to be written...
 
 ## Specific Setups
+
+- to be written...
 
